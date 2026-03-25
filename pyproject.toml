@@ -1,0 +1,16 @@
+[project]
+name = "dbq-bridge"
+version = "0.1.0"
+description = "Azure Databricks SQL to Google BigQuery extract/load helpers"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Satish Chauhan" }]
+dependencies = [
+    "databricks-sql-connector>=3.0.0",
+    "databricks-sdk>=0.18.0",
+    "google-cloud-bigquery>=3.25.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
